@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <h1>Maths grade 12 unit 1 videos</h1>
+    <p>Grade 12 unit 1 by Ethiopian Education</p>
+
+    <section>
+        <h2>Maths unit 1 part 1</h2>
+        <iframe 
+            width="350"
+            height="200"
+            src="https://www.youtube.com/embed/JgAbwdNiqzM"
+            title="grade 12 maths unit 1 part 1"
+            allow="accelerometer,autoplay,clipboard-write,encrypted-media,gyroscope,web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section>
+        <h2>Maths unit 1 part 2</h2>
+        <iframe 
+            width="350"
+            height="200"
+            src=""
+            title="grade 12 maths unit 1 part 2"
+            allow="accelerometer,autoplay,clipboard-write,encrypted-media,gyroscope,web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section>
+        <h2>Maths unit 1 part 3</h2>
+        <iframe 
+            width="350"
+            height="200"
+            src=""
+            title="grade 12 maths unit 1 part 3"
+            allow="accelerometer,autoplay,clipboard-write,encrypted-media,gyroscope,web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section>
+        <h2>Maths unit 1 part 4</h2>
+        <iframe 
+            width="350"
+            height="200"
+            src=""
+            title="grade 12 maths unit 1 part 4"
+            allow="accelerometer,autoplay,clipboard-write,encrypted-media,gyroscope,web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section>
+        <h2>Maths unit 1 part 5</h2>
+        <iframe 
+            width="350"
+            height="200"
+            src="https://www.youtube.com/embed/9NbdWmpBfMQ"
+            title="grade 12 maths unit 1 part 5"
+            allow="accelerometer,autoplay,clipboard-write,encrypted-media,gyroscope,web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+</body>
+</html>
